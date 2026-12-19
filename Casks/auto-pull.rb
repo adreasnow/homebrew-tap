@@ -2,15 +2,15 @@
 cask "auto-pull" do
   app "Auto Pull.app"
 
-  version "2026.12.1"
+  version "2026.12.2"
 
   on_macos do
     on_arm do
-      sha256 "5c949b5250226371fc8a8baf4d120a7e1e14b546fdf65599c99468aab2eb1b6f"
+      sha256 "313189d04ccaf04af04f51963b69fafda90778cd466df7726f7fa08b1874978b"
       url "https://github.com/adreasnow/auto-pull/releases/download/v#{version}/auto-pull_darwin_arm64.zip"
     end
     on_intel do
-      sha256 "e9a29a2129e37b6fb90c124298863bcb07cce71fc7d01efcb66d33aa8adec270"
+      sha256 "c6270e8594b821be1a9c74f75cf7501837d334f121cf3f66a0de7cf3e4b694f3"
       url "https://github.com/adreasnow/auto-pull/releases/download/v#{version}/auto-pull_darwin_amd64.zip"
     end
   end
