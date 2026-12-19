@@ -5,13 +5,13 @@
 class Keys < Formula
   desc "Lightweight Go wrapper around your OS keychain to act as a simple CLI tool for managing secrets."
   homepage "https://github.com/adreasnow/keys"
-  version "2026.12.1"
+  version "2026.12.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/adreasnow/keys/releases/download/v2026.12.1/keys_darwin_amd64.tar.gz"
-      sha256 "fdee7e2a6c30af600740e4dc7a81bb9b18b6c0832e0e5371b0f244a9cc046f44"
+      url "https://github.com/adreasnow/keys/releases/download/v2026.12.2/keys_darwin_amd64.tar.gz"
+      sha256 "238106e6085dbf1352342f7358e7cd68da3d2157a8bae7a1689f16c0d3f35632"
 
       define_method(:install) do
         bin.install "keys"
@@ -21,8 +21,8 @@ class Keys < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/adreasnow/keys/releases/download/v2026.12.1/keys_darwin_arm64.tar.gz"
-      sha256 "e88e2b9287a103187775ad71f036379ccfbf96205bb7580f19b49d7bf6126184"
+      url "https://github.com/adreasnow/keys/releases/download/v2026.12.2/keys_darwin_arm64.tar.gz"
+      sha256 "842f0e802ba18a5e5e56b78d1d5e10dd5f5ff14056937ddb1d42ede4deb201b2"
 
       define_method(:install) do
         bin.install "keys"
@@ -35,8 +35,8 @@ class Keys < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/adreasnow/keys/releases/download/v2026.12.1/keys_linux_amd64.tar.gz"
-      sha256 "b15ce5f22b405c185ad6dbb547c19d302125e037500840ff2485dfbf614a54fb"
+      url "https://github.com/adreasnow/keys/releases/download/v2026.12.2/keys_linux_amd64.tar.gz"
+      sha256 "3c7b1c0b87ef229d4337a329a5b368458d752de6d15e7da8c104c3d3bbe0c4e4"
       define_method(:install) do
         bin.install "keys"
         bash_completion.install "completions/keys.bash" => "keys"
@@ -45,8 +45,8 @@ class Keys < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/adreasnow/keys/releases/download/v2026.12.1/keys_linux_arm64.tar.gz"
-      sha256 "d7af7496a32dd0f6bc8147ed89633559bd9292c98d91f436d432a248ae7cd9a9"
+      url "https://github.com/adreasnow/keys/releases/download/v2026.12.2/keys_linux_arm64.tar.gz"
+      sha256 "f2d27a8d77eec89886c5c9afd4104014731e2c4b134bbdaa18f7e5cfaefd3330"
       define_method(:install) do
         bin.install "keys"
         bash_completion.install "completions/keys.bash" => "keys"
